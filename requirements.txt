@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+pandas
+numpy
+matplotlib
+scikit-learn
+tensorflow
+deep-translator
+datasets
